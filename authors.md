@@ -7,7 +7,7 @@
 ## Citation
 
 Source:
-[`DESCRIPTION`](https://github.com/fabiandistler/c4r/blob/main/DESCRIPTION)
+[`DESCRIPTION`](https://github.com/fabiandistler/c4r/blob/v0.2.0/DESCRIPTION)
 
 Distler F (2026). *c4r: Create C4 Architecture Diagrams*. R package
 version 0.2.0, <https://fabiandistler.github.io/c4r/>.
